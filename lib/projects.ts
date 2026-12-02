@@ -164,7 +164,7 @@ export const PROJECTS: Project[] = [
   "CGI",
   "Photography",
 ],
-  featured: true,
+  featured: false,
 
   summary:
     "The full launch for a Northern Quarter rental development: identity, website, landing pages, brochure, flyers, floor plans, social, hoardings and construction-site OOH  -  one visual system across every piece.",
@@ -353,7 +353,7 @@ export const PROJECTS: Project[] = [
     place: "Manchester / Dubai / Hong Kong",
     categories: ["Websites & Digital", "Brand & Identity"],
     tags: ["Web design", "CMS", "SEO", "Front-end build", "Analytics", "Accessibility"],
-    featured: true,
+    featured: false,
     summary:
       "The group's corporate site - the front door for a property investment business operating across the UK, the Gulf and Asia.",
     brief:
@@ -429,7 +429,7 @@ export const PROJECTS: Project[] = [
     "CGI",
     "Social",
   ],
-  featured: true,
+  featured: false,
   summary:
     "A multilingual launch for Vita Living at Circle Square, selling into the UK, the Gulf and Asia at the same time. Day-in-the-life film, lifestyle shoot, virtual tour and three-language site.",
   brief:
@@ -749,7 +749,7 @@ details: [
     place: "UK / GCC / Global",
     categories: ["AI & Creative Tools", "Brand & Identity", "Websites & Digital"],
     tags: ["Automation", "SEO", "Analytics", "Design system", "Web design"],
-    featured: true,
+    featured: false,
     restricted: true,
     summary:
       "A named, branded SEO intelligence product for the marketing team, running on an automated pipeline that reports itself every month.",
@@ -795,7 +795,7 @@ details: [
     place: "Birmingham",
     categories: ["Websites & Digital", "Property & Sales Collateral", "Campaigns"],
     tags: ["Web design", "Art direction", "Brochures", "Floor plans", "SEO"],
-    featured: true,
+    featured: false,
     summary:
       "Launch site and sales collateral for a Birmingham development sold to UK and overseas investors.",
     brief:
@@ -844,7 +844,7 @@ details: [
     place: "Birmingham",
     categories: ["Websites & Digital", "Property & Sales Collateral"],
     tags: ["Web design", "Front-end build"],
-    featured: true,
+    featured: false,
     summary:
       "An investor landing page for Affinity Living Lancaster Wharf, 266 build-to-rent apartments on Birmingham's city-centre waterfront.",
     brief:
@@ -922,7 +922,7 @@ details: [
     place: "Dubai",
     categories: ["Websites & Digital"],
     tags: ["Web design", "Front-end build"],
-    featured: true,
+    featured: false,
     summary:
       "A Dubai property search website for buyers and investors, designed and built end to end.",
     brief:
@@ -1027,7 +1027,7 @@ details: [
     place: "Dubai, UAE",
     categories: ["AI & Creative Tools"],
     tags: ["Automation", "Design system", "Web design", "Analytics"],
-    featured: true,
+    featured: false,
     restricted: false,
     summary:
       "A GenAI creative production and governance tool built for Nivara Bank to automate campaign adaptation, brand compliance, and feedback loops.",
@@ -1069,7 +1069,7 @@ details: [
     place: "Bangalore",
     categories: ["Websites & Digital"],
     tags: ["Web design", "Art direction", "CMS", "SEO", "Photography"],
-    featured: true,
+    featured: false,
     summary:
       "A website for a furniture manufacturer selling to interior designers, contractors and developers.",
     brief:
@@ -1118,7 +1118,7 @@ details: [
     place: "UK / GCC / Asia",
     categories: ["AI & Creative Tools"],
     tags: ["Automation", "Design system", "Analytics"],
-    featured: true,
+    featured: false,
     restricted: true,
     summary:
       "An AI tool that fixes the three places creative teams lose the most time: the brief, the review and the learning afterwards.",
@@ -1166,7 +1166,7 @@ points: [
     place: "Bangalore",
     categories: ["AI & Creative Tools"],
     tags: ["Automation", "Social", "Paid media", "Email", "RTL / Arabic", "Accessibility", "Front-end build"],
-    featured: true,
+    featured: false,
     summary:
       "A browser tool that turns one hero image and one brief into eight campaign formats, laid out around the product and checked before anyone approves them.",
     brief:
@@ -1268,7 +1268,7 @@ points: [
     place: "UK / GCC / Global",
     categories: ["AI & Creative Tools"],
     tags: ["Automation", "Design system"],
-    featured: true,
+    featured: false,
     restricted: true,
     summary:
       "A structured briefing workflow for a marketing team across three regions, replacing briefs that arrived by email, Slack and WhatsApp.",
@@ -1317,7 +1317,7 @@ points: [
   place: "Dubai",
   categories: ["AI Imagery"],
   tags: ["Generative AI", "Art direction", "Governance", "Brand identity"],
-  featured: true,
+  featured: false,
   summary:
     "An editorial visual direction exploring contrast, hard light, and tactile realism through AI image production.",
   brief:
@@ -1353,7 +1353,7 @@ points: [
     place: "India",
     categories: ["Websites & Digital", "AI & Creative Tools"],
     tags: ["Web design", "Art direction", "CMS", "SEO", "Photography"],
-    featured: true,
+    featured: false,
     summary:
       "Search hundreds of names for the one that's yours  -  instantly.",
     brief:
@@ -1397,7 +1397,7 @@ points: [
     place: "Bangalore",
     categories: ["AI Imagery"],
     tags: ["Generative AI", "Art direction", "Governance", "RTL / Arabic"],
-    featured: true,
+    featured: false,
     summary:
       "One real showroom photograph restyled for four customers with AI, and the policy that decides what AI is allowed to change.",
     brief:
@@ -1533,7 +1533,7 @@ points: [
     place: "Dubai",
     categories: ["Websites & Digital", "Brand & Identity"],
     tags: ["Web design", "Front-end build", "Art direction", "CMS"],
-    featured: true,
+    featured: false,
     summary:
       "Website and ticket booking experience for one of Dubai Mall's most visited attractions, as part of the in-house UI/UX team.",
     brief:
