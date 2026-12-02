@@ -875,6 +875,76 @@ details: [
   },
 
     {
+  slug: "ai-imagery",
+  title: "AI Film & Imagery",
+  featured: true,
+  client: "Self-initiated",
+  year: "2026",
+  place: "Dubai",
+  categories: ["AI Imagery"],
+  tags: ["Generative AI", "Art direction", "Photography", "CGI"],
+  summary:
+    "Everyday property, product and lifestyle images, turned into campaign visuals with AI, while the building, room or car stays true.",
+  brief:
+    "Change the light, the setting and the story. *Never the product.*",
+  body: [
+    "Each piece starts from a real asset: a drone shot, a rental listing photo, an architect's drawing or a studio car photo. AI changes the sky, the styling, the setting and the angle. The product itself stays exactly as it is, checked against the original and composited back by hand where needed.",
+    "The same method carries into outdoor work. Two billboard concepts break the frame, a train and a horse coming out of the board, so a passing driver gets the idea in about two seconds.",
+  ],
+  role: ["Art direction", "AI image production", "Retouching"],
+  points: [
+    "Real source material in, product unchanged out",
+    "Every result checked against the original, hand-composited where needed",
+    "Outdoor concepts that read in about two seconds",
+  ],
+  // TODO: if any Select Property images are included, add: credits: "Select Property imagery shown with permission"
+  poster: "/media/ai-images/poster.webp",
+  still: "/media/ai-images/ice.webp",
+  gallery: [
+    { src: "https://www.youtube.com/watch?v=iWpzAw-NIOM", alt: "Payment plan concept video", kind: "full", title: "Payment plan concept", caption: "A payment plan told as a love story" },
+    { src: "https://www.youtube.com/embed/nHVOJdWaTlE", alt: "AI-generated imagery showreel", kind: "full", title: "Showreel" },
+    { src: "/media/ai-images/tower-before.webp", alt: "Manchester tower, Original drone shot and The same tower at golden hour", kind: "full",
+      title: "Before", caption: "Original drone shot. Flat sky, flat light." },
+
+      { src: "/media/ai-images/blush.mp4", alt: "Blush", kind: "split",
+      title: "No studio. No crew. No shoot. Just GPT and Google Flow.", caption: "THE BLUSH concept product shoot" },
+
+      { src: "/media/ai-images/girl.webp", alt: "Lifestyle swimming pool", kind: "split",
+      title: "Peacock feather in plum chiaroscuro", caption: "Close-up editorial shot created from GPT6 Astra" },
+
+      { src: "https://www.youtube.com/embed/ltoJu6PruHQ", alt: "Interactive floorplan", kind: "full", title: "No more boring floorplans" },
+    { src: "/media/ai-images/tower-before.webp", alt: "Floor plans are boring. Buyers have to guess what the home feels like.", kind: "full",
+      title: "Before", caption: "Floor plans are boring. Buyers have to guess what the home feels like." },
+
+    { src: "/media/ai-images/ice.webp", alt: "Ice girl", kind: "full",
+      title: "Ice in her gaze. Fire in her spirit.", caption: "Created from GPT6 Astra" },
+
+     { src: "/media/ai-images/father1.webp", alt: "Father", kind: "split",
+      title: "Visual story telling", caption: "Visual story telling" },
+
+      { src: "/media/ai-images/father2.webp", alt: "Father daughter", kind: "split",
+      title: "Visual story telling", caption: "Visual story telling created from GPT6 Astra" },
+
+
+    { src: "/media/ai-images/swimming-pool.webp", alt: "Lifestyle swimming pool", kind: "full",
+      title: "Lifestyle swimming pool", caption: "Realistic human elements with a double exposure effect" },
+
+
+    { src: "/media/ai-images/apartment-before.webp", alt: "Apartment with basic rental staging and apartment restaged as a luxury home ", kind: "full",
+      title: "Before", caption: "Basic rental staging." },
+
+    { src: "/media/ai-images/car-moodboard.webp", alt: "One car shown in five campaign directions", kind: "full",
+      title: "One car, five campaigns", caption: "One studio side profile, five directions. Concept work." },
+
+    { src: "/media/ai-images/etihad-rail.webp", alt: "Concept billboard for Etihad Rail: a train breaking out through a tunnel in the frame", kind: "full",
+      title: "Billboard concept, Etihad Rail", caption: "The train breaks out of the board. Concept work." },
+
+    { src: "/media/ai-images/hrs-billboard.webp", alt: "Concept billboard for HRS Developers: a bronze horse rising out of the frame", kind: "full",
+      title: "Billboard concept, HRS Developers", caption: "A bronze horse rising out of the frame. Concept work." },
+   ],
+  },
+
+  {
     slug: "konfianz",
     title: "Konfianz",
     client: "Digital services",
@@ -904,7 +974,7 @@ details: [
     reel: [
       { src: "/media/konfianz/logos.webp", alt: "Konfianz logo and brand mark" },
       { src: "/media/konfianz/mateo.webp", alt: "Konfianz brand application" },
-      { src: "/media/konfianz/popup.webp", alt: "Konfianz popup" },
+      { src: "/media/konfianz/screens.webp", alt: "Konfianz screens" },
     ],
     gallery: [
       { src: "/media/konfianz/wing.webp", alt: "Konfianz brand identity system", kind: "full" },
@@ -947,78 +1017,6 @@ details: [
     ],
   },
 
-  {
-  slug: "ai-imagery",
-  title: "AI Film & Imagery",
-  featured: true,
-  client: "Self-initiated",
-  year: "2026",
-  place: "Dubai",
-  categories: ["AI Imagery"],
-  tags: ["Generative AI", "Art direction", "Photography", "CGI"],
-  summary:
-    "Everyday property, product and lifestyle images, turned into campaign visuals with AI, while the building, room or car stays true.",
-  brief:
-    "Change the light, the setting and the story. *Never the product.*",
-  body: [
-    "Each piece starts from a real asset: a drone shot, a rental listing photo, an architect's drawing or a studio car photo. AI changes the sky, the styling, the setting and the angle. The product itself stays exactly as it is, checked against the original and composited back by hand where needed.",
-    "The same method carries into outdoor work. Two billboard concepts break the frame, a train and a horse coming out of the board, so a passing driver gets the idea in about two seconds.",
-  ],
-  role: ["Art direction", "AI image production", "Retouching"],
-  points: [
-    "Real source material in, product unchanged out",
-    "Every result checked against the original, hand-composited where needed",
-    "Outdoor concepts that read in about two seconds",
-  ],
-  // TODO: if any Select Property images are included, add: credits: "Select Property imagery shown with permission"
-  poster: "/media/ai-images/poster.webp",
-  still: "/media/ai-images/ice.webp",
-  gallery: [
-    { src: "https://www.youtube.com/watch?v=iWpzAw-NIOM", alt: "Payment plan concept video", kind: "full", title: "Payment plan concept", caption: "A payment plan told as a love story" },
-    { src: "https://www.youtube.com/embed/nHVOJdWaTlE", alt: "AI-generated imagery showreel", kind: "full", title: "Showreel" },
-    { src: "/media/ai-images/tower-before.webp", alt: "Manchester tower, Original drone shot and The same tower at golden hour", kind: "full",
-      title: "Before", caption: "Original drone shot. Flat sky, flat light." },
-
-      { src: "/media/ai-images/blush.mp4", alt: "Blush", kind: "split",
-      title: "No studio. No crew. No shoot. Just GPT and Google Flow.", caption: "THE BLUSH concept product shoot" },
-  
-      { src: "/media/ai-images/girl.webp", alt: "Lifestyle swimming pool", kind: "split",
-      title: "Peacock feather in plum chiaroscuro", caption: "Close-up editorial shot created from GPT6 Astra" }, 
-
-      { src: "https://www.youtube.com/embed/ltoJu6PruHQ", alt: "Interactive floorplan", kind: "full", title: "No more boring floorplans" },
-    { src: "/media/ai-images/tower-before.webp", alt: "Floor plans are boring. Buyers have to guess what the home feels like.", kind: "full",
-      title: "Before", caption: "Floor plans are boring. Buyers have to guess what the home feels like." },
-    
-    { src: "/media/ai-images/ice.webp", alt: "Ice girl", kind: "full",
-      title: "Ice in her gaze. Fire in her spirit.", caption: "Created from GPT6 Astra" },
-
-     { src: "/media/ai-images/father1.webp", alt: "Father", kind: "split",
-      title: "Visual story telling", caption: "Visual story telling" },
-  
-      { src: "/media/ai-images/father2.webp", alt: "Father daughter", kind: "split",
-      title: "Visual story telling", caption: "Visual story telling created from GPT6 Astra" },
-
-   
-    { src: "/media/ai-images/swimming-pool.webp", alt: "Lifestyle swimming pool", kind: "full",
-      title: "Lifestyle swimming pool", caption: "Realistic human elements with a double exposure effect" },
-  
-     
-    { src: "/media/ai-images/apartment-before.webp", alt: "Apartment with basic rental staging and apartment restaged as a luxury home ", kind: "full",
-      title: "Before", caption: "Basic rental staging." },
-
-    { src: "/media/ai-images/car-moodboard.webp", alt: "One car shown in five campaign directions", kind: "full",
-      title: "One car, five campaigns", caption: "One studio side profile, five directions. Concept work." },
-
-    { src: "/media/ai-images/etihad-rail.webp", alt: "Concept billboard for Etihad Rail: a train breaking out through a tunnel in the frame", kind: "full",
-      title: "Billboard concept, Etihad Rail", caption: "The train breaks out of the board. Concept work." },
-
-    { src: "/media/ai-images/hrs-billboard.webp", alt: "Concept billboard for HRS Developers: a bronze horse rising out of the frame", kind: "full",
-      title: "Billboard concept, HRS Developers", caption: "A bronze horse rising out of the frame. Concept work." },
-   ],
-  },
-
-  
-  
   {
     slug: "nivara",
     title: "Nivara Studio",
