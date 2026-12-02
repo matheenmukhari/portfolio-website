@@ -164,7 +164,7 @@ export const PROJECTS: Project[] = [
   "CGI",
   "Photography",
 ],
-  featured: false,
+  featured: true,
 
   summary:
     "The full launch for a Northern Quarter rental development: identity, website, landing pages, brochure, flyers, floor plans, social, hoardings and construction-site OOH  -  one visual system across every piece.",
@@ -353,7 +353,7 @@ export const PROJECTS: Project[] = [
     place: "Manchester / Dubai / Hong Kong",
     categories: ["Websites & Digital", "Brand & Identity"],
     tags: ["Web design", "CMS", "SEO", "Front-end build", "Analytics", "Accessibility"],
-    featured: false,
+    featured: true,
     summary:
       "The group's corporate site - the front door for a property investment business operating across the UK, the Gulf and Asia.",
     brief:
@@ -429,7 +429,7 @@ export const PROJECTS: Project[] = [
     "CGI",
     "Social",
   ],
-  featured: false,
+  featured: true,
   summary:
     "A multilingual launch for Vita Living at Circle Square, selling into the UK, the Gulf and Asia at the same time. Day-in-the-life film, lifestyle shoot, virtual tour and three-language site.",
   brief:
@@ -795,7 +795,7 @@ details: [
     place: "Birmingham",
     categories: ["Websites & Digital", "Property & Sales Collateral", "Campaigns"],
     tags: ["Web design", "Art direction", "Brochures", "Floor plans", "SEO"],
-    featured: false,
+    featured: true,
     summary:
       "Launch site and sales collateral for a Birmingham development sold to UK and overseas investors.",
     brief:
@@ -844,7 +844,7 @@ details: [
     place: "Birmingham",
     categories: ["Websites & Digital", "Property & Sales Collateral"],
     tags: ["Web design", "Front-end build"],
-    featured: false,
+    featured: true,
     summary:
       "An investor landing page for Affinity Living Lancaster Wharf, 266 build-to-rent apartments on Birmingham's city-centre waterfront.",
     brief:
@@ -882,7 +882,7 @@ details: [
     place: "Dubai",
     categories: ["Brand & Identity", "Websites & Digital"],
     tags: ["Brand identity", "Web design", "Art direction"],
-    featured: false,
+    featured: true,
     summary:
       "Brand identity and website for a senior-led creative and digital studio serving property developers.",
     brief:
