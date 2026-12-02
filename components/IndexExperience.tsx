@@ -178,7 +178,7 @@ export default function IndexExperience() {
       </section>
 
       {/* ------------------------------ sheets ------------------------------ */}
-      {PROJECTS.slice(0, 7).map((project, i) => {
+      {PROJECTS.filter(p => p.featured).slice(0, 7).map((project, i) => {
         const flip = i % 2 === 1;
         return (
           /* Flex column, not an absolute band: the title row reserves its own
