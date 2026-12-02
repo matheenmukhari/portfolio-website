@@ -904,7 +904,7 @@ details: [
     reel: [
       { src: "/media/konfianz/logos.webp", alt: "Konfianz logo and brand mark" },
       { src: "/media/konfianz/mateo.webp", alt: "Konfianz brand application" },
-      { src: "/media/konfianz/poster.webp", alt: "Konfianz AI images" },
+      { src: "/media/konfianz/popup.webp", alt: "Konfianz popup" },
     ],
     gallery: [
       { src: "/media/konfianz/wing.webp", alt: "Konfianz brand identity system", kind: "full" },
@@ -972,8 +972,9 @@ details: [
   ],
   // TODO: if any Select Property images are included, add: credits: "Select Property imagery shown with permission"
   poster: "/media/ai-images/poster.webp",
+  still: "/media/ai-images/ice.webp",
   gallery: [
-    { src: "https://www.youtube.com/watch?v=iWpzAw-NIOM", alt: "Payment plan concept video", kind: "full" },
+    { src: "https://www.youtube.com/watch?v=iWpzAw-NIOM", alt: "Payment plan concept video", kind: "full", title: "Payment plan concept", caption: "A payment plan told as a love story" },
     { src: "https://www.youtube.com/embed/nHVOJdWaTlE", alt: "AI-generated imagery showreel", kind: "full", title: "Showreel" },
     { src: "/media/ai-images/tower-before.webp", alt: "Manchester tower, Original drone shot and The same tower at golden hour", kind: "full",
       title: "Before", caption: "Original drone shot. Flat sky, flat light." },
