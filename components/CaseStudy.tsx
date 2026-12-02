@@ -11,13 +11,21 @@ import MediaGL from "./MediaGL";
 import CaseStudyDetails from "./CaseStudyDetails";
 import { accents } from "@/lib/text";
 
+function getYouTubeEmbedSrc(src: string): string | null {
+  if (src.includes("youtube.com/embed/")) return src;
+  const watchMatch = src.match(/[?&]v=([^&]+)/);
+  if (watchMatch) return `https://www.youtube.com/embed/${watchMatch[1]}`;
+  return null;
+}
+
 function renderMedia(item: MediaItem, className?: string) {
   const { src, alt, poster } = item;
-  if (src.includes("youtube.com/embed")) {
+  const embedSrc = getYouTubeEmbedSrc(src);
+  if (embedSrc) {
     return (
       <div className={`relative w-full ${className ?? ""}`} style={{ aspectRatio: "16/9" }}>
         <iframe
-          src={src}
+          src={embedSrc}
           title={alt}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
