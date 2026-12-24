@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { gsap, ScrollTrigger, revealHeading, prefersReducedMotion } from "@/lib/gsap";
@@ -56,6 +56,10 @@ export default function CaseStudy({ project, next }: { project: Project; next: P
   const heroTitle = useRef<HTMLHeadingElement>(null);
   const briefTitle = useRef<HTMLParagraphElement>(null);
   const [step, setStep] = useState(0);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [lightboxIndex, setLightboxIndex] = useState(0);
+  const [isGrabbing, setIsGrabbing] = useState(false);
+  const dragStartX = useRef(0);
   const router = useRouter();
 
   // Optional media. A project with none of it still renders a full case study —
@@ -63,6 +67,28 @@ export default function CaseStudy({ project, next }: { project: Project; next: P
   const reel = project.reel ?? [];
   const gallery = project.gallery ?? [];
   const strip = project.strip ?? [];
+
+  useEffect(() => {
+    if (!lightboxOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const handler = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLightboxOpen(false);
+      if (e.key === "ArrowLeft") setLightboxIndex((i) => (i - 1 + strip.length) % strip.length);
+      if (e.key === "ArrowRight") setLightboxIndex((i) => (i + 1) % strip.length);
+    };
+    window.addEventListener("keydown", handler);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener("keydown", handler);
+    };
+  }, [lightboxOpen, strip.length]);
+
+  useEffect(() => {
+    const up = () => setIsGrabbing(false);
+    window.addEventListener("mouseup", up);
+    return () => window.removeEventListener("mouseup", up);
+  }, []);
   const outcome = project.outcome ?? [];
   const hasReel = reel.length > 0;
 
@@ -542,15 +568,24 @@ export default function CaseStudy({ project, next }: { project: Project; next: P
           <div
             className="rail-track flex gap-[var(--spacing-gutter)] px-[var(--spacing-page)] max-md:snap-x max-md:snap-mandatory max-md:overflow-x-auto max-md:pb-4 max-md:[-ms-overflow-style:none] max-md:[scrollbar-width:none]"
             data-cursor="drag"
+            style={{ cursor: isGrabbing ? "grabbing" : "grab" }}
+            onMouseDown={() => setIsGrabbing(true)}
           >
-            {strip.map((item) => (
+            {strip.map((item, idx) => (
               <div
-  key={item.src}
-  className="h-[42svh] w-auto shrink-0 max-md:snap-start md:h-[58svh]"
-  style={{ aspectRatio: item.aspect ?? "16/9" }}
->
-  <MediaGL src={item.src} alt={item.alt ?? ""} className="h-full w-full" />
-</div>
+                key={item.src}
+                className="relative h-[42svh] w-auto shrink-0 max-md:snap-start md:h-[58svh]"
+                style={{ aspectRatio: item.aspect ?? "16/9", cursor: isGrabbing ? "grabbing" : "zoom-in" }}
+                onMouseDown={(e) => { dragStartX.current = e.clientX; }}
+                onClick={(e) => {
+                  if (Math.abs(e.clientX - dragStartX.current) < 5) {
+                    setLightboxIndex(idx);
+                    setLightboxOpen(true);
+                  }
+                }}
+              >
+                <MediaGL src={item.src} alt={item.alt ?? ""} className="h-full w-full" />
+              </div>
             ))}
           </div>
         </section>
@@ -599,6 +634,79 @@ export default function CaseStudy({ project, next }: { project: Project; next: P
           </Link>
         </div>
       </section>
+
+      {/* Lightbox overlay */}
+      {strip.length > 0 && (
+        <div
+          aria-modal
+          role="dialog"
+          aria-label="Image lightbox"
+          className={`fixed inset-0 z-50 flex items-center justify-center bg-black/90 backdrop-blur-sm transition-opacity duration-300 ${lightboxOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
+          onClick={() => setLightboxOpen(false)}
+        >
+          {/* Counter top-left */}
+          <span className="type-micro tnum absolute left-6 top-6 select-none text-paper/60">
+            {String(lightboxIndex + 1).padStart(2, "0")} / {String(strip.length).padStart(2, "0")}
+          </span>
+
+          {/* Close button */}
+          <button
+            type="button"
+            aria-label="Close lightbox"
+            className="absolute right-6 top-6 text-paper/60 transition-colors hover:text-paper"
+            onClick={(e) => { e.stopPropagation(); setLightboxOpen(false); }}
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M15 5L5 15M5 5L15 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+          </button>
+
+          {/* Previous arrow */}
+          <button
+            type="button"
+            aria-label="Previous image"
+            className="absolute left-6 top-1/2 -translate-y-1/2 text-paper/60 transition-colors hover:text-paper"
+            onClick={(e) => { e.stopPropagation(); setLightboxIndex((lightboxIndex - 1 + strip.length) % strip.length); }}
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+
+          {/* Image container */}
+          <div
+            className="relative max-h-[80vh] max-w-[90vw]"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              key={lightboxIndex}
+              src={strip[lightboxIndex]?.src}
+              alt={strip[lightboxIndex]?.alt ?? ""}
+              className="max-h-[80vh] max-w-[90vw] object-contain"
+            />
+          </div>
+
+          {/* Next arrow */}
+          <button
+            type="button"
+            aria-label="Next image"
+            className="absolute right-6 top-1/2 -translate-y-1/2 text-paper/60 transition-colors hover:text-paper"
+            onClick={(e) => { e.stopPropagation(); setLightboxIndex((lightboxIndex + 1) % strip.length); }}
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+
+          {/* Caption */}
+          {strip[lightboxIndex]?.alt && (
+            <p className="type-micro absolute bottom-6 left-1/2 -translate-x-1/2 select-none text-center text-paper/60">
+              {strip[lightboxIndex].alt}
+            </p>
+          )}
+        </div>
+      )}
     </div>
   );
 }
